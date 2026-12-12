@@ -100,7 +100,7 @@
 |--------|-------|
 | أمثلة موثّقة | **12** |
 | اختيار تحريري | **2** |
-| تاريخ التوليد | **الجمعة، 11 ديسمبر 2026 في 10:01:25 ص UTC** |
+| تاريخ التوليد | **السبت، 12 ديسمبر 2026 في 5:31:03 ص UTC** |
 
 </div>
 
@@ -832,6 +832,6 @@ Create a realistic UGC-style lifestyle grocery-shopping vlog filmed vertically o
 **[أرسل مثالًا موثّقًا](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ضع نجمة للمجموعة](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills)**
 
-<sub>وُلّد من بيانات محلية مُدارة بالإصدارات في 2026-12-11T10:01:25.383Z</sub>
+<sub>وُلّد من بيانات محلية مُدارة بالإصدارات في 2026-12-12T05:31:03.302Z</sub>
 
 </div>
