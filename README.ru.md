@@ -100,7 +100,7 @@
 |--------|-------|
 | Проверенные примеры | **12** |
 | Редакционный выбор | **2** |
-| Сгенерировано | **суббота, 19 декабря 2026 г. в 13:56:08 UTC** |
+| Сгенерировано | **суббота, 19 декабря 2026 г. в 19:37:25 UTC** |
 
 </div>
 
@@ -832,6 +832,6 @@ Create a realistic UGC-style lifestyle grocery-shopping vlog filmed vertically o
 **[Отправить проверенный пример](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Поставить звезду коллекции](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills)**
 
-<sub>Сгенерировано из версионируемых локальных данных 2026-12-19T13:56:08.103Z</sub>
+<sub>Сгенерировано из версионируемых локальных данных 2026-12-19T19:37:25.168Z</sub>
 
 </div>
