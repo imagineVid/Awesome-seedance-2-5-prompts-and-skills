@@ -100,7 +100,7 @@ Empieza con una acción y una idea de cámara. Añade restricciones de tiempo, a
 |--------|-------|
 | Casos verificados | **12** |
 | Selección editorial | **2** |
-| Generado | **miércoles, 30 de diciembre de 2026, 21:54:22 UTC** |
+| Generado | **jueves, 31 de diciembre de 2026, 5:40:18 UTC** |
 
 </div>
 
@@ -832,6 +832,6 @@ El texto editorial y el código creados por ImagineVid están publicados bajo [C
 **[Envía un caso verificado](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Añade una estrella a la colección](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills)**
 
-<sub>Generado a partir de datos locales versionados el 2026-12-30T21:54:22.404Z</sub>
+<sub>Generado a partir de datos locales versionados el 2026-12-31T05:40:18.356Z</sub>
 
 </div>
