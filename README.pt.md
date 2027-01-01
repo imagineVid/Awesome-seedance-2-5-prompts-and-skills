@@ -100,7 +100,7 @@ Comece com uma ação e uma ideia de câmara. Acrescente timing, áudio e restri
 |--------|-------|
 | Casos verificados | **12** |
 | Seleção editorial | **2** |
-| Gerado | **sexta-feira, 1 de janeiro de 2027 às 01:16:48 UTC** |
+| Gerado | **sexta-feira, 1 de janeiro de 2027 às 12:21:08 UTC** |
 
 </div>
 
@@ -832,6 +832,6 @@ O texto editorial e o código produzidos pelo ImagineVid estão licenciados ao a
 **[Enviar um caso verificado](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Adicionar uma estrela à coleção](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills)**
 
-<sub>Gerado a partir de dados locais versionados em 2027-01-01T01:16:48.032Z</sub>
+<sub>Gerado a partir de dados locais versionados em 2027-01-01T12:21:08.390Z</sub>
 
 </div>
