@@ -100,7 +100,7 @@
 |--------|-------|
 | 検証済みケース | **12** |
 | 編集部のおすすめ | **2** |
-| 生成日時 | **2027年1月1日金曜日 22:00:59 UTC** |
+| 生成日時 | **2027年1月2日土曜日 5:29:20 UTC** |
 
 </div>
 
@@ -832,6 +832,6 @@ ImagineVidが作成した編集テキストとコードは[CC BY 4.0](https://cr
 **[検証済みケースを投稿する](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[コレクションにスターを付ける](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills)**
 
-<sub>バージョン管理されたローカルデータから生成： 2027-01-01T22:00:59.862Z</sub>
+<sub>バージョン管理されたローカルデータから生成： 2027-01-02T05:29:20.657Z</sub>
 
 </div>
